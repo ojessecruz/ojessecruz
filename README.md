@@ -8,7 +8,7 @@ I build Laravel and Livewire products end to end, then extract the reusable part
 
 [![Followers](https://img.shields.io/github/followers/ojessecruz?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/ojessecruz?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ojessecruz-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ojessecruz)
-[![X](https://img.shields.io/badge/X-@ojessecruz-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ojessecruz)
+[![X](https://img.shields.io/badge/X-@jessecruz-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jessecruz)
 
 </div>
 
