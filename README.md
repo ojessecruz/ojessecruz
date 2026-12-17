@@ -46,10 +46,17 @@ I build Laravel and Livewire products end to end, then extract the reusable part
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/ojessecruz/omni-leads">Omni Leads</a> · Creator</h3>
       <p>ICP-driven lead generation. Describe who you sell to and a four-stage pipeline (discovery → enrichment → qualification) turns it into searches, enriches each company with email and WhatsApp, scores it against the ICP, and lets you talk to it from a built-in WhatsApp inbox.</p>
       <a href="https://github.com/ojessecruz/omni-leads">Explore project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ojessecruz/calmfeed">CalmFeed</a> · Creator</h3>
+      <p>A browser extension that filters your X timeline down to your interests with AI. By default the model runs on your machine (Gemini Nano or Qwen via WebGPU) and nothing leaves it; bring your own API key if you prefer. On any error the tweet shows: the filter never hides because of a failure.</p>
+      <a href="https://chromewebstore.google.com/detail/calmfeed/mblbngioopopflbdkpeokcpokaekpach"><img src="https://img.shields.io/badge/Chrome_Web_Store-install-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Install from the Chrome Web Store" /></a>
+      <br />
+      <a href="https://github.com/ojessecruz/calmfeed">Explore project →</a>
     </td>
   </tr>
 </table>
